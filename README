@@ -1,0 +1,10 @@
+Resumen para git (Plan de Acción):
+	
+	Entrada: Disco duro viejo (Escaneo total).
+
+	Proceso: Leer EXIF (Fecha) -> Comparar Hash (Evitar duplicados) -> Renombrar.
+
+	Salida: Carpeta organizada por Año/Mes en el Pendrive.
+
+	
+	usar Python y Docker.
